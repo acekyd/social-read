@@ -1,0 +1,12 @@
+{
+  "name": "@acekyd/social-read",
+  "version": "0.1.0",
+  "description": "Read public social links from the command line and tell an agent what was actually available.",
+  "type": "module",
+  "bin": { "social-read": "./social-read.mjs" },
+  "files": ["social-read.mjs", "lib"],
+  "engines": { "node": ">=22" },
+  "repository": "github:acekyd/social-read",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
