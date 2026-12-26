@@ -1,0 +1,4 @@
+interface:
+  display_name: "Social Read"
+  short_description: "Inspect public posts, video frames and transcripts"
+  default_prompt: "Use $social-read to check what this link shows and says."

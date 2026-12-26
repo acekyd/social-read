@@ -1,10 +1,10 @@
 {
   "name": "@acekyd/social-read",
-  "version": "0.1.0",
-  "description": "Read public social links from the command line and tell an agent what was actually available.",
+  "version": "0.2.0",
+  "description": "An agent skill for reading public posts, inspecting images and video, and transcribing speech.",
   "type": "module",
   "bin": { "social-read": "./social-read.mjs" },
-  "files": ["social-read.mjs", "lib"],
+  "files": ["social-read.mjs", "lib", "skills/social-read"],
   "engines": { "node": ">=22" },
   "repository": "github:acekyd/social-read",
   "scripts": { "test": "node --test" },
